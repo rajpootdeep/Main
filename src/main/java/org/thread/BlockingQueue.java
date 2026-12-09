@@ -12,7 +12,7 @@ public class BlockingQueue {
         capacity = cap;
     }
 
-    public synchronized boolean add(int item) {
+    public synchronized boolean add(int item) { // producer
         while (q.size() == capacity) {
             try {
                 q.wait();
@@ -26,7 +26,7 @@ public class BlockingQueue {
         return true;
     }
 
-    public synchronized int remove() {
+    public synchronized int remove() { // consumer
         while (q.isEmpty()) {
             try {
                 q.wait();

@@ -3,27 +3,79 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="models/gemini-2.5-flash" />
+    <option name="selectedProviderName" value="Gemini" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="ee2f0e70-c327-4bf3-ba81-8d31dff57cc2" name="Changes" comment="Updated and added code">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/java26/Demo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/thread/ThreadLocalExample.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/collectionFramework/Queue/PQueueMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/collectionFramework/Queue/StudentMarks.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/collectionFramework/genericsCollections/GenericListCustom.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/collectionFramework/genericsCollections/GenericMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/DuplicateCharAndCountOfString.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/FirstRepeatingNumberInGivenArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/KthLargestAndKthSmallestNumInGivenArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/MoveAllOddNoToLastAndEvenToFirstInGivenArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/PrefixArraySumOrRunningArraySum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/ReverseArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/RotateArrrByKsSteps.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/SortArrConsistingOfZoreAndOneUsingTwoPointers.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/SquaresTheNonDecreasingNumberInSameSortedArr.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/TargetSumTotalNumbersOfPairInTheArrWhoseSumEqualTo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/TargetSumTotalNumbersOfTripletInTheArrWhoseSumEqualTo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/TwoDArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/arrayManipulationFindUniqueNumberFromArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lambda/problem/FilterByType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lambda/problem/FilteringCondition.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lambda/problem/Hotel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lambda/problem/HotelService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/practiceBasicCode/SwapTwoN.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/lambda/mainLambda.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/lambda/mainLambda.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/thread/BlockingQueue.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/thread/BlockingQueue.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/thread/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/thread/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/thread/ThreadLocalExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/thread/ThreadLocalExample.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="CopilotChats">
+    <option name="panelChat">
+      <chat>
+        <option name="activeSessionId" value="51280de3-c18f-484a-b95f-384750bc4b3c" />
+        <option name="sessions">
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="51280de3-c18f-484a-b95f-384750bc4b3c" />
+            <option name="modeId" value="Ask" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+        </option>
+        <option name="type" value="PANEL" />
+      </chat>
+    </option>
+  </component>
   <component name="CopilotPersistence">
     <persistenceIdMap>
-      <entry key="_/Users/deepkumar/IdeaProjects/Main" value="2lXweA61xw6wwQOlFJk2RqS6gFg" />
+      <entry key="_C:/Users/DeepNarayanKumar/deep java/Main" value="2lXweA61xw6wwQOlFJk2RqS6gFg" />
     </persistenceIdMap>
   </component>
+  <component name="CopilotUserSelectedChatMode">
+    <option name="chatModeId" value="Agent" />
+  </component>
+  <component name="CopilotUserSelectedModel">
+    <selectedModels>
+      <entry key="chat-panel" value="GPT-4.1" />
+      <entry key="agent-panel" value="GPT-4.1" />
+    </selectedModels>
+  </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="121" />
+    <option name="cachedIndexableFilesCount" value="132" />
   </component>
   <component name="ExternalProjectsData">
     <projectState path="$PROJECT_DIR$">
@@ -77,17 +129,92 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/rajpootdeep/Main.git&quot;,
-    &quot;accountId&quot;: &quot;dd4b3539-eac0-46ca-a814-cbb20c778495&quot;
+    &quot;accountId&quot;: &quot;29b5f046-1210-41c9-8ece-0d9eb64f4084&quot;
   }
 }</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.817902058557781" />
+      <entry key="MS500" value="1.9605980275564805" />
+      <entry key="S2" value="2.0322882620706606" />
+      <entry key="S5" value="2.3043560698661274" />
+      <entry key="S10" value="2.694701784800965" />
+      <entry key="S30" value="3.9576807879317037" />
+      <entry key="S60" value="6.6071945231529945" />
+      <entry key="M2" value="11.717698189705487" />
+      <entry key="M5" value="21.468958296137828" />
+      <entry key="M10" value="28.90061342429528" />
+      <entry key="M15" value="33.20648716889484" />
+      <entry key="M30" value="43.439737073181675" />
+      <entry key="H1" value="58.553946930609776" />
+      <entry key="H2" value="74.48265535485177" />
+      <entry key="H4" value="86.85022335727241" />
+      <entry key="D1" value="116.14599641595359" />
+      <entry key="W1" value="289.29305542181737" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.926712330714395E-10" />
+      <entry key="MS500" value="0.012395843059590099" />
+      <entry key="S2" value="0.3401482279525482" />
+      <entry key="S5" value="0.7778677377004489" />
+      <entry key="S10" value="1.1678870337337603" />
+      <entry key="S30" value="1.6441366489754565" />
+      <entry key="S60" value="1.8169953876595875" />
+      <entry key="M2" value="2.006099114850287" />
+      <entry key="M5" value="2.5421614816272466" />
+      <entry key="M10" value="3.056041176327535" />
+      <entry key="M15" value="3.354589265819393" />
+      <entry key="M30" value="4.007924570449093" />
+      <entry key="H1" value="4.87976594326772" />
+      <entry key="H2" value="5.6963697958233235" />
+      <entry key="H4" value="6.272651138704545" />
+      <entry key="D1" value="11.151882327641149" />
+      <entry key="W1" value="49.78594135108469" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8913668077889101" />
+      <entry key="MS500" value="1.280007351642223" />
+      <entry key="S2" value="1.959612341591339" />
+      <entry key="S5" value="2.7926100016338893" />
+      <entry key="S10" value="3.6395527478241405" />
+      <entry key="S30" value="5.452022774791177" />
+      <entry key="S60" value="8.280545879474948" />
+      <entry key="M2" value="13.591655871908268" />
+      <entry key="M5" value="23.920923043605463" />
+      <entry key="M10" value="31.899476614734898" />
+      <entry key="M15" value="36.51813595671149" />
+      <entry key="M30" value="47.41957568072775" />
+      <entry key="H1" value="63.41468398321146" />
+      <entry key="H2" value="80.16706272796618" />
+      <entry key="H4" value="93.1160047003447" />
+      <entry key="D1" value="127.29626523901916" />
+      <entry key="W1" value="339.07832306983596" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8
 }</component>
   <component name="ProjectId" id="2lXweA61xw6wwQOlFJk2RqS6gFg" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelProviderName" value="Gemini" />
+            <option name="modelType" value="byok_id" />
+            <option name="modelValue" value="models/gemini-2.5-flash" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -108,7 +235,9 @@
     "Gradle.Main [:org.collectionFramework.HashMp.main()].executor": "Run",
     "Gradle.Main [:org.collectionFramework.LinkedKListImpl.main()].executor": "Run",
     "Gradle.Main [:org.collectionFramework.Map.HashMapImplementation.main()].executor": "Run",
+    "Gradle.Main [:org.collectionFramework.Queue.PQueueMain.main()].executor": "Run",
     "Gradle.Main [:org.collectionFramework.ValidInputString.main()].executor": "Run",
+    "Gradle.Main [:org.collectionFramework.genericsCollections.GenericMain.main()].executor": "Run",
     "Gradle.Main [:org.example.AllSubstring.main()].executor": "Run",
     "Gradle.Main [:org.example.Altimetrik.main()].executor": "Run",
     "Gradle.Main [:org.example.CitiusTech.main()].executor": "Run",
@@ -119,18 +248,28 @@
     "Gradle.Main [:org.example.PeersIsLand.main()].executor": "Run",
     "Gradle.Main [:org.example.Practice.main()].executor": "Run",
     "Gradle.Main [:org.example.XPheno.main()].executor": "Run",
+    "Gradle.Main [:org.example.practice.KthLargestAndKthSmallestNumInGivenArray.main()].executor": "Run",
+    "Gradle.Main [:org.example.practice.MoveAllOddNoToLastAndEvenToFirstInGivenArray.main()].executor": "Run",
+    "Gradle.Main [:org.example.practice.ReverseArray.main()].executor": "Run",
+    "Gradle.Main [:org.example.practice.SortArrConsistingOfZoreAndOneUsingTwoPointers.main()].executor": "Run",
+    "Gradle.Main [:org.example.practice.TargetSumTotalNumbersOfPairInTheArrWhoseSumEqualTo.main()].executor": "Run",
+    "Gradle.Main [:org.example.practice.TargetSumTotalNumbersOfTripletInTheArrWhoseSumEqualTo.main()].executor": "Run",
+    "Gradle.Main [:org.example.practice.TwoDArray.main()].executor": "Run",
     "Gradle.Main [:org.immutable.Strings.main()].executor": "Run",
     "Gradle.Main [:org.immutable.Test.main()].executor": "Run",
     "Gradle.Main [:org.java17.CarRecord.main()].executor": "Run",
     "Gradle.Main [:org.java17.Main.main()].executor": "Run",
     "Gradle.Main [:org.jdbc.Main.main()].executor": "Run",
     "Gradle.Main [:org.lambda.mainLambda.main()].executor": "Run",
+    "Gradle.Main [:org.lambda.problem.HotelService.main()].executor": "Run",
     "Gradle.Main [:org.multiThreading.ExecutorFramework.Main.main()].executor": "Run",
     "Gradle.Main [:org.multiThreading.ExecutorFramework.Problem.main()].executor": "Run",
     "Gradle.Main [:org.multiThreading.ExplicitLock.Main.main()].executor": "Run",
     "Gradle.Main [:org.multiThreading.VirtualThread.Main.main()].executor": "Run",
+    "Gradle.Main [:org.practiceBasicCode.IntToBinary.main()].executor": "Run",
     "Gradle.Main [:org.practiceBasicCode.NthNearestPalindromeNumber.main()].executor": "Run",
     "Gradle.Main [:org.practiceBasicCode.NumberPattern.main()].executor": "Run",
+    "Gradle.Main [:org.practiceBasicCode.SwapTwoN.main()].executor": "Run",
     "Gradle.Main [:org.practiceBasicCode.TWO_D_ARRAYLIST.main()].executor": "Run",
     "Gradle.Main [:org.practiceBasicCode.TempPractice.main()].executor": "Run",
     "Gradle.Main [:org.practiceBasicCode.TrianglePattern.main()].executor": "Run",
@@ -155,14 +294,15 @@
     "Gradle.Main [:org.test.test.main()].executor": "Run",
     "Gradle.Main [:org.thread.DeadLock.main()].executor": "Run",
     "Gradle.Main [:org.thread.Main.main()].executor": "Run",
-    "Gradle.Main [:org.thread.ThreadLocalExample.main()].executor": "Run",
     "Gradle.Main [build].executor": "Run",
     "Gradle.Main [dependencies].executor": "Run",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
     "git-widget-placeholder": "develop",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/intellij/Java_Notes",
@@ -174,17 +314,47 @@
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "preferences.updates",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
     "two.files.diff.last.used.file": "D:/intellij/Deflt/Main/Main/src/main/java/org/example/Main.java"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.ThreadLocalExample">
-    <configuration name="ThreadLocalExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.thread.ThreadLocalExample" />
+  <component name="RunManager" selected="Application.TwoDArray">
+    <configuration default="true" type="AZURE_FUNCTION_SUPPORT" factoryName="Run Functions">
+      <option name="appName" />
+      <option name="appServicePlanName" />
+      <option name="appServicePlanResourceGroup" />
+      <option name="appSettingsKey" value="c4786b7b-73cd-495f-95d3-bd8a7d25c7a1" />
+      <option name="artifact" />
+      <option name="debugOptions" />
+      <option name="deployment" />
+      <option name="deploymentStagingDirectoryPath" />
+      <option name="funcPath" />
+      <option name="functionHostArguments" />
+      <option name="hostJsonPath" />
+      <option name="insightsName" />
+      <option name="instrumentationKey" />
+      <option name="javaVersion" />
+      <option name="localSettingsJsonPath" />
+      <option name="moduleName" />
+      <option name="os" />
+      <option name="pricingTier" />
+      <option name="providerMap">
+        <map />
+      </option>
+      <option name="region" />
+      <option name="resourceGroup" />
+      <option name="stagingFolder" />
+      <option name="subscription" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MoveAllOddNoToLastAndEvenToFirstInGivenArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.practice.MoveAllOddNoToLastAndEvenToFirstInGivenArray" />
       <module name="Main.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.thread.*" />
+          <option name="PATTERN" value="org.example.practice.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -192,12 +362,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="org.multiThreading.ExecutorFramework.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.multiThreading.ExecutorFramework.Main" />
+    <configuration name="ReverseArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.practice.ReverseArray" />
       <module name="Main.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.multiThreading.ExecutorFramework.*" />
+          <option name="PATTERN" value="org.example.practice.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -205,12 +375,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="org.multiThreading.ExplicitLock.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.multiThreading.ExplicitLock.Main" />
+    <configuration name="SortArrConsistingOfZoreAndOneUsingTwoPointers" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.practice.SortArrConsistingOfZoreAndOneUsingTwoPointers" />
       <module name="Main.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.multiThreading.ExplicitLock.*" />
+          <option name="PATTERN" value="org.example.practice.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -218,12 +388,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="org.multiThreading.VirtualThread.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.multiThreading.VirtualThread.Main" />
+    <configuration name="TargetSumTotalNumbersOfTripletInTheArrWhoseSumEqualTo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.practice.TargetSumTotalNumbersOfTripletInTheArrWhoseSumEqualTo" />
       <module name="Main.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.multiThreading.VirtualThread.*" />
+          <option name="PATTERN" value="org.example.practice.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -231,45 +401,34 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Main [build]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
-      <ExternalSystemSettings>
-        <option name="executionName" />
-        <option name="externalProjectPath" value="$PROJECT_DIR$" />
-        <option name="externalSystemIdString" value="GRADLE" />
-        <option name="scriptParameters" />
-        <option name="taskDescriptions">
-          <list />
-        </option>
-        <option name="taskNames">
-          <list>
-            <option value="build" />
-          </list>
-        </option>
-        <option name="vmOptions" />
-      </ExternalSystemSettings>
-      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
-      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
-      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
-      <DebugAllEnabled>false</DebugAllEnabled>
-      <RunAsTest>false</RunAsTest>
-      <GradleProfilingDisabled>false</GradleProfilingDisabled>
-      <GradleCoverageDisabled>false</GradleCoverageDisabled>
-      <method v="2" />
+    <configuration name="TwoDArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.practice.TwoDArray" />
+      <module name="Main.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.practice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.ThreadLocalExample" />
-        <item itemvalue="Application.org.multiThreading.VirtualThread.Main" />
-        <item itemvalue="Gradle.Main [build]" />
-        <item itemvalue="Application.org.multiThreading.ExecutorFramework.Main" />
-        <item itemvalue="Application.org.multiThreading.ExplicitLock.Main" />
+        <item itemvalue="Application.TwoDArray" />
+        <item itemvalue="Application.MoveAllOddNoToLastAndEvenToFirstInGivenArray" />
+        <item itemvalue="Application.SortArrConsistingOfZoreAndOneUsingTwoPointers" />
+        <item itemvalue="Application.ReverseArray" />
+        <item itemvalue="Application.TargetSumTotalNumbersOfTripletInTheArrWhoseSumEqualTo" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.32098.37" />
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.58" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.58" />
       </set>
     </attachedChunks>
   </component>
