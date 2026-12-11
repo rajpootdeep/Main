@@ -52,9 +52,126 @@ public class TwoDArray {
     }
 
 
-    private static void transposeInplace(int[][] arr) {
+    private static void transposeInplaceSquareMatrix(int[][] arr) {
+        for (int i = 0; i < arr.length; i++) {
+            for (int j = i; j < arr.length; j++) {
+                if (i == j) continue;
+                int tmp = arr[i][j];
+                arr[i][j] = arr[j][i];
+                arr[j][i] = tmp;
+            }
+        }
 
 
+    }
+
+    private static void rotateSquareMatrix(int[][] arr) {
+
+        //transpose
+        for (int i = 0; i < arr.length; i++) {
+            for (int j = i; j < arr.length; j++) {
+                int tmp = arr[i][j];
+                arr[i][j] = arr[j][i];
+                arr[j][i] = tmp;
+            }
+        }
+
+        // reverse  each row
+
+        for (int i = 0; i < arr.length; i++) {
+            int right = arr[i].length - 1;
+            int left = 0;
+            while (left < right) {
+                int tmp = arr[i][left];
+                arr[i][left] = arr[i][right];
+                arr[i][right] = tmp;
+                left++;
+                right--;
+            }
+        }
+
+
+    }
+
+
+    private static void firstNrowsOfPascalTriangle(int n) {
+        int[][] ans = new int[n][];
+        for (int i = 0; i < n; i++) {
+            // each row of jagged array having i+1 columns.
+            ans[i] = new int[i + 1];
+
+            // first and last column of each row is 1 in pascal Triangle.
+            ans[i][0] = 1;
+            ans[i][i] = 1;
+
+            for (int j = 1; j < ans[i].length - 1; j++) {
+                ans[i][j] = ans[i - 1][j - 1] + ans[i - 1][j];
+            }
+
+
+        }
+
+    }
+
+
+    private static void printArrayInSpiralOrder(int[][] arr) {
+
+        int topRow = 0;
+        int bottomRow = arr.length - 1;
+        int leftCol = 0;
+        int rightCol = arr[0].length - 1;
+        while (topRow <= bottomRow && leftCol <= rightCol) {
+
+            //top row -> topRow to rightCol
+
+            for (int i = leftCol; i <= rightCol; i++) {
+                System.out.print(arr[topRow][i]);
+            }
+            topRow++;
+
+            //right column -> topRow to bottomRow
+            for (int i = topRow; i <= bottomRow; i++) {
+                System.out.print(arr[i][rightCol]);
+            }
+            rightCol--;
+
+            //bottom row -> rightColumn to leftColumn
+
+            for (int i = rightCol; i >= leftCol; i--) {
+                System.out.print(arr[bottomRow][i]);
+            }
+            bottomRow--;
+
+
+            //left column -> bottomRow to topRow
+            for (int i = bottomRow; i >= topRow; i--) {
+                System.out.println(arr[i][leftCol]);
+                leftCol++;
+            }
+
+        }
+    }
+
+    private static int[][] generateSpiralMatrixForNCrossN(int n) {
+        int[][] matrix = new int[n][n];
+        int currentElelmet = 1;
+        while (currentElelmet < n * n) {
+
+
+        }
+
+
+        return matrix;
+    }
+
+
+    private static int rectangleSumeForGivenTwoCoordinatesUsingprefixSum(int[][] arr, int l1,int r1, int l2, int r2) {
+        // find prefix sum for the matrix by row wise and column wise of already row wise prefix sume matrix.
+        int sum = 0;
+
+
+
+        return sum;
 
     }
 

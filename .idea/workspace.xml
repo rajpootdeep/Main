@@ -9,33 +9,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ee2f0e70-c327-4bf3-ba81-8d31dff57cc2" name="Changes" comment="Updated and added code">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/collectionFramework/Queue/PQueueMain.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/collectionFramework/Queue/StudentMarks.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/collectionFramework/genericsCollections/GenericListCustom.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/collectionFramework/genericsCollections/GenericMain.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/DuplicateCharAndCountOfString.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/FirstRepeatingNumberInGivenArray.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/KthLargestAndKthSmallestNumInGivenArray.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/MoveAllOddNoToLastAndEvenToFirstInGivenArray.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/PrefixArraySumOrRunningArraySum.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/ReverseArray.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/RotateArrrByKsSteps.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/SortArrConsistingOfZoreAndOneUsingTwoPointers.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/SquaresTheNonDecreasingNumberInSameSortedArr.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/TargetSumTotalNumbersOfPairInTheArrWhoseSumEqualTo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/TargetSumTotalNumbersOfTripletInTheArrWhoseSumEqualTo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/TwoDArray.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/arrayManipulationFindUniqueNumberFromArray.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/lambda/problem/FilterByType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/lambda/problem/FilteringCondition.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/lambda/problem/Hotel.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/lambda/problem/HotelService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/practiceBasicCode/SwapTwoN.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/lambda/mainLambda.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/lambda/mainLambda.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/thread/BlockingQueue.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/thread/BlockingQueue.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/thread/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/thread/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/thread/ThreadLocalExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/thread/ThreadLocalExample.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/practice/TwoDArray.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/practice/TwoDArray.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -138,61 +113,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.817902058557781" />
-      <entry key="MS500" value="1.9605980275564805" />
-      <entry key="S2" value="2.0322882620706606" />
-      <entry key="S5" value="2.3043560698661274" />
-      <entry key="S10" value="2.694701784800965" />
-      <entry key="S30" value="3.9576807879317037" />
-      <entry key="S60" value="6.6071945231529945" />
-      <entry key="M2" value="11.717698189705487" />
-      <entry key="M5" value="21.468958296137828" />
-      <entry key="M10" value="28.90061342429528" />
-      <entry key="M15" value="33.20648716889484" />
-      <entry key="M30" value="43.439737073181675" />
-      <entry key="H1" value="58.553946930609776" />
-      <entry key="H2" value="74.48265535485177" />
-      <entry key="H4" value="86.85022335727241" />
-      <entry key="D1" value="116.14599641595359" />
-      <entry key="W1" value="289.29305542181737" />
+      <entry key="MS100" value="1.2573984263542108E-31" />
+      <entry key="MS500" value="8.028414190986334E-7" />
+      <entry key="S2" value="0.04988039576643732" />
+      <entry key="S5" value="0.5300702502503488" />
+      <entry key="S10" value="1.232893655471078" />
+      <entry key="S30" value="2.5691280666294567" />
+      <entry key="S60" value="5.497100311998752" />
+      <entry key="M2" value="12.756692966899486" />
+      <entry key="M5" value="26.08381943803147" />
+      <entry key="M10" value="37.245322695190204" />
+      <entry key="M15" value="44.758415444401734" />
+      <entry key="M30" value="60.333876957860745" />
+      <entry key="H1" value="79.32365005576396" />
+      <entry key="H2" value="100.10347298337341" />
+      <entry key="H4" value="120.06864765296797" />
+      <entry key="D1" value="231.87949116411986" />
+      <entry key="W1" value="476.39510083868123" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.926712330714395E-10" />
-      <entry key="MS500" value="0.012395843059590099" />
-      <entry key="S2" value="0.3401482279525482" />
-      <entry key="S5" value="0.7778677377004489" />
-      <entry key="S10" value="1.1678870337337603" />
-      <entry key="S30" value="1.6441366489754565" />
-      <entry key="S60" value="1.8169953876595875" />
-      <entry key="M2" value="2.006099114850287" />
-      <entry key="M5" value="2.5421614816272466" />
-      <entry key="M10" value="3.056041176327535" />
-      <entry key="M15" value="3.354589265819393" />
-      <entry key="M30" value="4.007924570449093" />
-      <entry key="H1" value="4.87976594326772" />
-      <entry key="H2" value="5.6963697958233235" />
-      <entry key="H4" value="6.272651138704545" />
-      <entry key="D1" value="11.151882327641149" />
-      <entry key="W1" value="49.78594135108469" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000000002" />
+      <entry key="S10" value="1.0000000145021875" />
+      <entry key="S30" value="1.0033414261424534" />
+      <entry key="S60" value="1.0797378709186571" />
+      <entry key="M2" value="1.398130671227208" />
+      <entry key="M5" value="2.2097677879633295" />
+      <entry key="M10" value="3.2899953212527193" />
+      <entry key="M15" value="4.16576829709379" />
+      <entry key="M30" value="6.056673386653398" />
+      <entry key="H1" value="8.076984670029159" />
+      <entry key="H2" value="9.6945319933105" />
+      <entry key="H4" value="10.87500170165708" />
+      <entry key="D1" value="20.13765150916061" />
+      <entry key="W1" value="62.71234835074448" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8913668077889101" />
-      <entry key="MS500" value="1.280007351642223" />
-      <entry key="S2" value="1.959612341591339" />
-      <entry key="S5" value="2.7926100016338893" />
-      <entry key="S10" value="3.6395527478241405" />
-      <entry key="S30" value="5.452022774791177" />
-      <entry key="S60" value="8.280545879474948" />
-      <entry key="M2" value="13.591655871908268" />
-      <entry key="M5" value="23.920923043605463" />
-      <entry key="M10" value="31.899476614734898" />
-      <entry key="M15" value="36.51813595671149" />
-      <entry key="M30" value="47.41957568072775" />
-      <entry key="H1" value="63.41468398321146" />
-      <entry key="H2" value="80.16706272796618" />
-      <entry key="H4" value="93.1160047003447" />
-      <entry key="D1" value="127.29626523901916" />
-      <entry key="W1" value="339.07832306983596" />
+      <entry key="MS100" value="8.763872947670252E-6" />
+      <entry key="MS500" value="0.0973959430691096" />
+      <entry key="S2" value="0.5959939854064963" />
+      <entry key="S5" value="1.2494680832442229" />
+      <entry key="S10" value="2.0242385046189777" />
+      <entry key="S30" value="3.466275643899969" />
+      <entry key="S60" value="6.506741033179683" />
+      <entry key="M2" value="14.098630214327398" />
+      <entry key="M5" value="28.2522507328313" />
+      <entry key="M10" value="40.50323077512959" />
+      <entry key="M15" value="48.8966521617985" />
+      <entry key="M30" value="66.37015052745728" />
+      <entry key="H1" value="87.38646935974232" />
+      <entry key="H2" value="109.78880266699053" />
+      <entry key="H4" value="130.93802621060522" />
+      <entry key="D1" value="252.01499398869905" />
+      <entry key="W1" value="539.1065998526664" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -219,105 +194,105 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.Main [:org.DSA.Search.BinarySearch.main()].executor": "Run",
-    "Gradle.Main [:org.DSA.Search.PracticeSearch.main()].executor": "Run",
-    "Gradle.Main [:org.DSA.Sorting.BubbleSort.main()].executor": "Run",
-    "Gradle.Main [:org.DSA.Sorting.InsertionSort.main()].executor": "Run",
-    "Gradle.Main [:org.DSA.Sorting.MergeSort.main()].executor": "Run",
-    "Gradle.Main [:org.DSA.Sorting.PracticeSortingQn.main()].executor": "Run",
-    "Gradle.Main [:org.DSA.Sorting.QuickSort.main()].executor": "Run",
-    "Gradle.Main [:org.DSA.Sorting.SelectionSort.main()].executor": "Run",
-    "Gradle.Main [:org.DesignPattern.Singleton.Driver.main()].executor": "Run",
-    "Gradle.Main [:org.SOLID.LSP.Main.main()].executor": "Run",
-    "Gradle.Main [:org.collectionFramework.CollectionsClass.main()].executor": "Run",
-    "Gradle.Main [:org.collectionFramework.HashMp.main()].executor": "Run",
-    "Gradle.Main [:org.collectionFramework.LinkedKListImpl.main()].executor": "Run",
-    "Gradle.Main [:org.collectionFramework.Map.HashMapImplementation.main()].executor": "Run",
-    "Gradle.Main [:org.collectionFramework.Queue.PQueueMain.main()].executor": "Run",
-    "Gradle.Main [:org.collectionFramework.ValidInputString.main()].executor": "Run",
-    "Gradle.Main [:org.collectionFramework.genericsCollections.GenericMain.main()].executor": "Run",
-    "Gradle.Main [:org.example.AllSubstring.main()].executor": "Run",
-    "Gradle.Main [:org.example.Altimetrik.main()].executor": "Run",
-    "Gradle.Main [:org.example.CitiusTech.main()].executor": "Run",
-    "Gradle.Main [:org.example.Coforge.main()].executor": "Run",
-    "Gradle.Main [:org.example.CoforgeClient.main()].executor": "Run",
-    "Gradle.Main [:org.example.HCL.main()].executor": "Run",
-    "Gradle.Main [:org.example.Main.main()].executor": "Run",
-    "Gradle.Main [:org.example.PeersIsLand.main()].executor": "Run",
-    "Gradle.Main [:org.example.Practice.main()].executor": "Run",
-    "Gradle.Main [:org.example.XPheno.main()].executor": "Run",
-    "Gradle.Main [:org.example.practice.KthLargestAndKthSmallestNumInGivenArray.main()].executor": "Run",
-    "Gradle.Main [:org.example.practice.MoveAllOddNoToLastAndEvenToFirstInGivenArray.main()].executor": "Run",
-    "Gradle.Main [:org.example.practice.ReverseArray.main()].executor": "Run",
-    "Gradle.Main [:org.example.practice.SortArrConsistingOfZoreAndOneUsingTwoPointers.main()].executor": "Run",
-    "Gradle.Main [:org.example.practice.TargetSumTotalNumbersOfPairInTheArrWhoseSumEqualTo.main()].executor": "Run",
-    "Gradle.Main [:org.example.practice.TargetSumTotalNumbersOfTripletInTheArrWhoseSumEqualTo.main()].executor": "Run",
-    "Gradle.Main [:org.example.practice.TwoDArray.main()].executor": "Run",
-    "Gradle.Main [:org.immutable.Strings.main()].executor": "Run",
-    "Gradle.Main [:org.immutable.Test.main()].executor": "Run",
-    "Gradle.Main [:org.java17.CarRecord.main()].executor": "Run",
-    "Gradle.Main [:org.java17.Main.main()].executor": "Run",
-    "Gradle.Main [:org.jdbc.Main.main()].executor": "Run",
-    "Gradle.Main [:org.lambda.mainLambda.main()].executor": "Run",
-    "Gradle.Main [:org.lambda.problem.HotelService.main()].executor": "Run",
-    "Gradle.Main [:org.multiThreading.ExecutorFramework.Main.main()].executor": "Run",
-    "Gradle.Main [:org.multiThreading.ExecutorFramework.Problem.main()].executor": "Run",
-    "Gradle.Main [:org.multiThreading.ExplicitLock.Main.main()].executor": "Run",
-    "Gradle.Main [:org.multiThreading.VirtualThread.Main.main()].executor": "Run",
-    "Gradle.Main [:org.practiceBasicCode.IntToBinary.main()].executor": "Run",
-    "Gradle.Main [:org.practiceBasicCode.NthNearestPalindromeNumber.main()].executor": "Run",
-    "Gradle.Main [:org.practiceBasicCode.NumberPattern.main()].executor": "Run",
-    "Gradle.Main [:org.practiceBasicCode.SwapTwoN.main()].executor": "Run",
-    "Gradle.Main [:org.practiceBasicCode.TWO_D_ARRAYLIST.main()].executor": "Run",
-    "Gradle.Main [:org.practiceBasicCode.TempPractice.main()].executor": "Run",
-    "Gradle.Main [:org.practiceBasicCode.TrianglePattern.main()].executor": "Run",
-    "Gradle.Main [:org.practiceBasicCode.libraryMgmt.LIBRARYMANAGEMENT.main()].executor": "Debug",
-    "Gradle.Main [:org.recursion.FrogJump.main()].executor": "Run",
-    "Gradle.Main [:org.recursion.KeyPadCombinations.main()].executor": "Run",
-    "Gradle.Main [:org.recursion.LinearSearchRecursion.main()].executor": "Run",
-    "Gradle.Main [:org.recursion.PrintArrayRecur.main()].executor": "Run",
-    "Gradle.Main [:org.recursion.ReverseString.main()].executor": "Run",
-    "Gradle.Main [:org.recursion.StringRecursion.main()].executor": "Run",
-    "Gradle.Main [:org.recursion.SumOfDisgitsAndPower.main()].executor": "Run",
-    "Gradle.Main [:org.recursion.factorial.main()].executor": "Run",
-    "Gradle.Main [:org.recursion.fibonacci.main()].executor": "Run",
-    "Gradle.Main [:org.recursion.gcdusingRecursion.main()].executor": "Run",
-    "Gradle.Main [:org.recursion.printOnetoN.main()].executor": "Run",
-    "Gradle.Main [:org.recursion.sumOfNaturalNumWithAltSign.main()].executor": "Run",
-    "Gradle.Main [:org.statics.Main.main()].executor": "Run",
-    "Gradle.Main [:org.streams.Main.main()].executor": "Run",
-    "Gradle.Main [:org.streams.parctice.main()].executor": "Run",
-    "Gradle.Main [:org.test.ClassA.main()].executor": "Run",
-    "Gradle.Main [:org.test.Main.main()].executor": "Run",
-    "Gradle.Main [:org.test.test.main()].executor": "Run",
-    "Gradle.Main [:org.thread.DeadLock.main()].executor": "Run",
-    "Gradle.Main [:org.thread.Main.main()].executor": "Run",
-    "Gradle.Main [build].executor": "Run",
-    "Gradle.Main [dependencies].executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "develop",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/intellij/Java_Notes",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
-    "two.files.diff.last.used.file": "D:/intellij/Deflt/Main/Main/src/main/java/org/example/Main.java"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.Main [:org.DSA.Search.BinarySearch.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.DSA.Search.PracticeSearch.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.DSA.Sorting.BubbleSort.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.DSA.Sorting.InsertionSort.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.DSA.Sorting.MergeSort.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.DSA.Sorting.PracticeSortingQn.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.DSA.Sorting.QuickSort.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.DSA.Sorting.SelectionSort.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.DesignPattern.Singleton.Driver.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.SOLID.LSP.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.collectionFramework.CollectionsClass.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.collectionFramework.HashMp.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.collectionFramework.LinkedKListImpl.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.collectionFramework.Map.HashMapImplementation.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.collectionFramework.Queue.PQueueMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.collectionFramework.ValidInputString.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.collectionFramework.genericsCollections.GenericMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.AllSubstring.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.Altimetrik.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.CitiusTech.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.Coforge.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.CoforgeClient.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.HCL.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.PeersIsLand.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.Practice.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.XPheno.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.practice.KthLargestAndKthSmallestNumInGivenArray.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.practice.MoveAllOddNoToLastAndEvenToFirstInGivenArray.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.practice.ReverseArray.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.practice.SortArrConsistingOfZoreAndOneUsingTwoPointers.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.practice.TargetSumTotalNumbersOfPairInTheArrWhoseSumEqualTo.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.practice.TargetSumTotalNumbersOfTripletInTheArrWhoseSumEqualTo.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.example.practice.TwoDArray.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.immutable.Strings.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.immutable.Test.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.java17.CarRecord.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.java17.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.jdbc.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.lambda.mainLambda.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.lambda.problem.HotelService.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.multiThreading.ExecutorFramework.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.multiThreading.ExecutorFramework.Problem.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.multiThreading.ExplicitLock.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.multiThreading.VirtualThread.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.practiceBasicCode.IntToBinary.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.practiceBasicCode.NthNearestPalindromeNumber.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.practiceBasicCode.NumberPattern.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.practiceBasicCode.SwapTwoN.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.practiceBasicCode.TWO_D_ARRAYLIST.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.practiceBasicCode.TempPractice.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.practiceBasicCode.TrianglePattern.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.practiceBasicCode.libraryMgmt.LIBRARYMANAGEMENT.main()].executor&quot;: &quot;Debug&quot;,
+    &quot;Gradle.Main [:org.recursion.FrogJump.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.recursion.KeyPadCombinations.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.recursion.LinearSearchRecursion.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.recursion.PrintArrayRecur.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.recursion.ReverseString.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.recursion.StringRecursion.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.recursion.SumOfDisgitsAndPower.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.recursion.factorial.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.recursion.fibonacci.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.recursion.gcdusingRecursion.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.recursion.printOnetoN.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.recursion.sumOfNaturalNumWithAltSign.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.statics.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.streams.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.streams.parctice.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.test.ClassA.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.test.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.test.test.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.thread.DeadLock.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [:org.thread.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [build].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Main [dependencies].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/intellij/Java_Notes&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;two.files.diff.last.used.file&quot;: &quot;D:/intellij/Deflt/Main/Main/src/main/java/org/example/Main.java&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Application.TwoDArray">
     <configuration default="true" type="AZURE_FUNCTION_SUPPORT" factoryName="Run Functions">
       <option name="appName" />
